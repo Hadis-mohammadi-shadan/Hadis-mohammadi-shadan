@@ -32,8 +32,7 @@ Frontend Developer in Progress | Computer Engineering Student
 
 ## 📫 Connect with me
 
-[
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)
 
-](https://linkedin.com/in/hadis-mohammadi-shadan)
+(https://linkedin.com/in/hadis-mohammadi-shadan)
